@@ -1,7 +1,8 @@
 version=0.1.2
 date=2026-11-27
 board=내부망 자유게시판에서 "OfficeTune" 검색
-note=(바뀐 내용을 한 줄에 하나씩 적어 주세요)
+note=자동 업데이트 시험판
+note=PDF 변환 탭 추가
 lite_url=https://github.com/zzelly/OfficeTune/releases/download/v0.1.2/OfficeTune_Lite_v0.1.2_Setup.exe
 lite_sha256=DD461ECDA5E6D517648C76D967A4C457773B0B9D941B3F67F7B8569CE2451DF9
 lite_size=6442554
