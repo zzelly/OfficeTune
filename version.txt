@@ -1,4 +1,10 @@
-version=0.1.0
+version=0.1.2
 date=2026-11-27
 board=내부망 자유게시판에서 "OfficeTune" 검색
-note=첫 시험판 (화면 뼈대)
+note=(바뀐 내용을 한 줄에 하나씩 적어 주세요)
+lite_url=https://github.com/zzelly/OfficeTune/releases/download/v0.1.2/OfficeTune_Lite_v0.1.2_Setup.exe
+lite_sha256=DD461ECDA5E6D517648C76D967A4C457773B0B9D941B3F67F7B8569CE2451DF9
+lite_size=6442554
+max_url=https://github.com/zzelly/OfficeTune/releases/download/v0.1.2/OfficeTune_Max_v0.1.2_Setup.exe
+max_sha256=2EA60C8084A6D6FCC53C8C2C6E2BDBF533E04C8A457A55C216C1D5730A6FCBEF
+max_size=6445163
