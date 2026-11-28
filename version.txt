@@ -1,8 +1,10 @@
-version=0.2.1
+version=0.2.6
 date=2026-11-28
 board=내부망 자유게시판에서 "OfficeTune" 검색
-note=새 탭 '계산기': 기간(일·주·개월·평일), 날짜 더하기, D-day, 나이(만·연·띠·다음 생일), 부가세, 평↔㎡
-note=업무 도우미 · 계산기 탭을 맨 뒤로 옮김
-url=https://github.com/zzelly/OfficeTune/releases/download/v0.2.1/OfficeTune_v0.2.1_Setup.exe
-sha256=D041C4EE116EFC6F71D42DF1E2F712FE470529202573BDA078A39E711068F906
-size=6499505
+note=탭 정리: '보안 점검'(개인정보 찾기 + 문서정보 지우기), '이미지'(그림 다듬기 + 문서를 그림으로), '폴더 정리'에 중복 파일
+note=PDF 점검은 PDF 도구의 '정보 보기'로, 단추에 마우스를 올리면 설명
+note=추첨 새로(사다리 타기 · 돌림판 · 로또 · 숫자 · 요일, 두근두근 효과), QR 코드
+note=계산기: 인건비 · 이자·대출 · 급여 공제(신고 보수월액 기준), 어두운 테마 색 맞춤
+url=https://github.com/zzelly/OfficeTune/releases/download/v0.2.6/OfficeTune_v0.2.6_Setup.exe
+sha256=56B196BB99B42C9422864063614CFA19BF0A611584F3FC2199BAE4E72DEB6776
+size=6528263
