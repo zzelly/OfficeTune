@@ -1,14 +1,8 @@
-
-version=0.2.0
+version=0.2.1
 date=2026-11-28
 board=내부망 자유게시판에서 "OfficeTune" 검색
-note=탭 구성 새로 정리 (문서·PDF·엑셀·한글·이미지·파일 도구 등)
-note=용량 줄이기에 '목표 용량(MB)' 추가 — 목표 바로 아래로 화질 손실 최소화
-note=새 기능: 글꼴 한 번에 바꾸기, 한글 표→엑셀 취합, PDF 쪽 번호·도장, 엑셀 값으로 나누기·두 파일 비교, 업무 도우미
-note=테마 디자인·안내창 새로 꾸밈, 목록 순서 바꾸기(▲▼·Ctrl+↑↓)·Delete 키
-url=https://github.com/zzelly/OfficeTune/releases/download/v0.2.0/OfficeTune_v0.2.0_Setup.exe
-sha256=59D1E784E915912F36DDA28F56AF8F22767A7FB8F551223514DF44860D69059B
-size=6498211
-lite_url=https://github.com/zzelly/OfficeTune/releases/download/v0.2.0/OfficeTune_v0.2.0_Setup.exe
-lite_sha256=59D1E784E915912F36DDA28F56AF8F22767A7FB8F551223514DF44860D69059B
-lite_size=6498211
+note=새 탭 '계산기': 기간(일·주·개월·평일), 날짜 더하기, D-day, 나이(만·연·띠·다음 생일), 부가세, 평↔㎡
+note=업무 도우미 · 계산기 탭을 맨 뒤로 옮김
+url=https://github.com/zzelly/OfficeTune/releases/download/v0.2.1/OfficeTune_v0.2.1_Setup.exe
+sha256=D041C4EE116EFC6F71D42DF1E2F712FE470529202573BDA078A39E711068F906
+size=6499505
