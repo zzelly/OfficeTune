@@ -1,7 +1,7 @@
-version=0.2.9
-date=2026-11-29
+version=0.3.0
+date=2026-11-30
 board=내부망 자유게시판에서 "OfficeTune" 검색
 note=(바뀐 내용을 한 줄에 하나씩 적어 주세요)
-url=https://github.com/zzelly/OfficeTune/releases/download/v0.2.9/OfficeTune_v0.2.9_Setup.exe
-sha256=49E57C20EBDAB520654FE5652A5597340BE6D99B6CBF99718910DCCDA5BC93D5
-size=6697326
+url=https://github.com/zzelly/OfficeTune/releases/download/v0.3.0/OfficeTune_v0.3.0_Setup.exe
+sha256=471EC240170CB3B8F8F1C500BB73AC01F2FB4EDECEED5CC0201B8F2FC0E1BDF1
+size=6707941
