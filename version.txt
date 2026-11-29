@@ -1,10 +1,7 @@
-version=0.2.6
-date=2026-11-28
+version=0.2.9
+date=2026-11-29
 board=내부망 자유게시판에서 "OfficeTune" 검색
-note=탭 정리: '보안 점검'(개인정보 찾기 + 문서정보 지우기), '이미지'(그림 다듬기 + 문서를 그림으로), '폴더 정리'에 중복 파일
-note=PDF 점검은 PDF 도구의 '정보 보기'로, 단추에 마우스를 올리면 설명
-note=추첨 새로(사다리 타기 · 돌림판 · 로또 · 숫자 · 요일, 두근두근 효과), QR 코드
-note=계산기: 인건비 · 이자·대출 · 급여 공제(신고 보수월액 기준), 어두운 테마 색 맞춤
-url=https://github.com/zzelly/OfficeTune/releases/download/v0.2.6/OfficeTune_v0.2.6_Setup.exe
-sha256=56B196BB99B42C9422864063614CFA19BF0A611584F3FC2199BAE4E72DEB6776
-size=6528263
+note=(바뀐 내용을 한 줄에 하나씩 적어 주세요)
+url=https://github.com/zzelly/OfficeTune/releases/download/v0.2.9/OfficeTune_v0.2.9_Setup.exe
+sha256=E232D88D9C0E76F0C157CCA2545285304FA9A1840FF3524CF2A63D5EA996DC94
+size=6639249
