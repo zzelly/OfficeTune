@@ -1,4 +1,4 @@
-version=0.4.0
+version=0.4.1
 date=2026-12-07
 board=내부망 자유게시판에서 "OfficeTune" 검색
 note=새 탭 [파일 비교] — 한글 · 워드 · 엑셀 두 파일에서 바뀐 곳을 찾아 대비표로, 명단 맞대기 · 폴더 비교도
@@ -11,6 +11,7 @@ note=엑셀 — 취합할 때 시트 고르기, 같은 줄 지우기 · 합친 �
 note=한글 취합 · 엑셀 취합 — 미제출 부서 확인과 독촉 문구 복사, 직제표 가져오기
 note=오늘의 한마디 — 사투리 말투 5가지 더 (경상도 · 전라도 · 강원도 · 제주도 · 평안도), '아주 자주' 빈도
 note=알림 창 모양 통일, 상용구 한글 줄임말, 화면 글씨 · 배치 정리
-url=https://github.com/zzelly/OfficeTune/releases/download/v0.4.0/OfficeTune_v0.4.0_Setup.exe
-sha256=29AEB558B4E0DDFF91790701DBBC0902AC77A7E4DCBACC6BD600987EE7D32A97
-size=6901820
+note=화면 다듬기 (윈도 11) — 둥근 모서리 메뉴 · 목록 · 달력 · 알림 창, 부드러운 아이콘, 눈이 편한 고른 탭 표시
+url=https://github.com/zzelly/OfficeTune/releases/download/v0.4.1/OfficeTune_v0.4.1_Setup.exe
+sha256=5348B559044D39C8946B23B1193D7186A21BD43C11CD1920872A21E2F4D01311
+size=6908578
