@@ -1,4 +1,4 @@
-version=0.5.9
+version=0.5.10
 date=2026-12-15
 board=자세한 사용법은 블로그에서 — blog.naver.com/tunelabs
 note=바탕화면 달력 — 늘 6주로 보여 크기 그대로, 일정을 두 번 눌러 바로 고치기
@@ -6,6 +6,6 @@ note=할 일 · 전화 · 회의 메모 — 마감일이 달력에 함께, 메�
 note=이미지 도구 — 용량만 줄이기
 note=엑셀 취합 — 더 정교해졌어요
 note=사용하면서 불편했던 부분을 다듬었어요
-url=https://github.com/zzelly/OfficeTune/releases/download/v0.5.9/OfficeTune_v0.5.9_Setup.exe
-sha256=EF16DEDA541C2FB990E07308F341ABE12027113879A4E0C7A42D05CEBB34138A
-size=7878550
+url=https://github.com/zzelly/OfficeTune/releases/download/v0.5.10/OfficeTune_v0.5.10_Setup.exe
+sha256=ED08E6453A089F6065715F418192DC6E0B9961088BA7BC1D9B3B08EBEC67C28A
+size=7878941
