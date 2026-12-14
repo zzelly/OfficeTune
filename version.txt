@@ -1,4 +1,4 @@
-version=0.5.5
+version=0.5.6
 date=2026-12-14
 board=내부망 자유게시판에서 "OfficeTune" 검색
 note=새 탭 [위젯] — 퇴근 시계 · 달력 · 할 일 · 메모 · 다음 일정 · 이번 주 · 습관 스탬프 · 기분 일기 · 점심 메뉴 뽑기 같은 작은 창을 바탕화면에, 아래 손잡이를 끌면 크기 소 · 중 · 대 (모두 켜기 · 모두 끄기 · 자동 정렬)
@@ -12,6 +12,6 @@ note=화면 다듬기 — 단추 · 카드 · 탭을 둥글게, 업무 도우미
 note=0.5 에서 — 새 탭 [자동 분류] (지난 자료로 학습해 분류 · Ctrl 톡 바로 조회) · [특화 업무] (강사수당 청구서), 테마 · 아이콘 랜덤
 note=0.4 에서 — 새 탭 [파일 비교] · [공문서 점검](골라서 고치기), Ctrl+K 탭 찾기, PDF · 이미지 워터마크, 엑셀 취합 시트 고르기, 미제출 부서 확인
 note=0.4 에서 — 사투리 말투 5가지, 알림 창 통일, 윈도 11 화면 다듬기, 보안이 강한 한글에서도 결과 한글 파일이 열리게
-url=https://github.com/zzelly/OfficeTune/releases/download/v0.5.5/OfficeTune_v0.5.5_Setup.exe
-sha256=46012B788BC8419D708EA63838C38953E5E889DF3ADEB4ED5FA0C487B902A1D4
-size=7869063
+url=https://github.com/zzelly/OfficeTune/releases/download/v0.5.6/OfficeTune_v0.5.6_Setup.exe
+sha256=9E1C2CE997D1F2FDB10476D06288903422EA388812A85153FED0FB4205D5A0C0
+size=7869560
